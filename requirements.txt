@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+python-multipart
+openai
+chromadb
+pypdf
+numpy
+pytest
+httpx
